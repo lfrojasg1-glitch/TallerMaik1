@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+public class Ejercicio19 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Ingresa el numero de ciclos: ");
+        int numberLimit = sc.nextInt();
+        float accumulative = 0;
+        String accumulativeString = "";
+        for (int i = 1; i < numberLimit; i++) {
+            accumulative = accumulative + ((float) (i * 2) / (i * 2 + 1));
+            System.out.println(accumulative);
+            accumulativeString = accumulativeString + (i * 2) + "/" + (i * 2 + 1 + " ");
+        }
+        System.out.println("La secuencia de numeros es: " + accumulativeString);
+        System.out.println("Y el resultado es: " + accumulative);
+    }
+}
